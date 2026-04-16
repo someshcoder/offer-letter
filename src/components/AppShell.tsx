@@ -51,7 +51,7 @@ export function AppShell({ initialTheme, userRole, children }: Props) {
                 Employee Management
               </span>
             </div>
-            <div className="size-10" aria-hidden /> {/* Spacer for balance */}
+            <div className="size-10" aria-hidden /> 
           </div>
         </header>
         <div className="min-w-0 flex-1">{children}</div>
